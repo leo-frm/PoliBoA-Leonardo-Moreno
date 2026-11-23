@@ -1,0 +1,154 @@
+CSCM × SCM × PoliBoA original — Threads.nthreads() = 4
+
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+▓  Helmholtz-Duffing  ·  grid 200×222
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+  Referência SCM serial: 4 atratores, 5.69 s | PoliBoA original: 4 atratores, 1.68 s
+  SCM serial × original: 0.8677
+
+  ── k = 1 regiões ──
+  CSCM: t_regiões 1.447 ± 0.009 s (máx) | t_junção 0.016 ± 0.001 s | t_final (rótulos + agrupamento) 0.002 ± 0.000 s
+        t_total = máx(t_regiões) + t_junção = 1.463 ± 0.010 s | tempo real (regiões em paralelo) 1.465 ± 0.009 s | memória 47.0 MB
+        t de cada região (última repetição): 1.458 s
+        atratores 4 | grupos novos na Etapa 2: 0 | árvores de células: 0
+  SCM (1 partições): mapa 1.431 ± 0.020 s | detecção 0.011 ± 0.000 s | total 1.442 ± 0.020 s | memória 31.0 MB | atratores 4
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 1.0000 | CSCM × SCM 1 partições 1.0000 | CSCM × original 0.8677
+  Destinos do mapa do CSCM diferentes do mapa serial: 0 de 44400 (0.00%)
+
+  ── k = 2 regiões ──
+  CSCM: t_regiões 0.728 ± 0.005 s (máx) | t_junção 0.015 ± 0.001 s | t_final (rótulos + agrupamento) 0.002 ± 0.000 s
+        t_total = máx(t_regiões) + t_junção = 0.743 ± 0.006 s | tempo real (regiões em paralelo) 0.745 ± 0.006 s | memória 45.1 MB
+        t de cada região (última repetição): 0.711 / 0.724 s
+        atratores 4 | grupos novos na Etapa 2: 0 | árvores de células: 430
+  SCM (2 partições): mapa 0.711 ± 0.003 s | detecção 0.011 ± 0.001 s | total 0.722 ± 0.003 s | memória 31.3 MB | atratores 4
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 0.9268 | CSCM × SCM 2 partições 1.0000 | CSCM × original 0.8653
+  Destinos do mapa do CSCM diferentes do mapa serial: 11512 de 44400 (25.93%)
+
+  ── k = 4 regiões ──
+  CSCM: t_regiões 0.390 ± 0.002 s (máx) | t_junção 0.013 ± 0.000 s | t_final (rótulos + agrupamento) 0.002 ± 0.000 s
+        t_total = máx(t_regiões) + t_junção = 0.403 ± 0.003 s | tempo real (regiões em paralelo) 0.405 ± 0.003 s | memória 45.1 MB
+        t de cada região (última repetição): 0.373 / 0.349 / 0.354 / 0.390 s
+        atratores 4 | grupos novos na Etapa 2: 0 | árvores de células: 1134
+  SCM (4 partições): mapa 0.378 ± 0.001 s | detecção 0.011 ± 0.000 s | total 0.389 ± 0.001 s | memória 32.1 MB | atratores 4
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 0.9001 | CSCM × SCM 4 partições 0.9252 | CSCM × original 0.8660
+  Destinos do mapa do CSCM diferentes do mapa serial: 16034 de 44400 (36.11%)
+  Figura: lit_cscm_hd_200x222_k4.png
+
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+▓  Pêndulo forçado  ·  grid 200×200
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+  Referência SCM serial: 2 atratores, 1.77 s | PoliBoA original: 2 atratores, 1.48 s
+  SCM serial × original: 0.7137
+
+  ── k = 1 regiões ──
+  CSCM: t_regiões 1.598 ± 0.003 s (máx) | t_junção 0.015 ± 0.001 s | t_final (rótulos + agrupamento) 0.001 ± 0.000 s
+        t_total = máx(t_regiões) + t_junção = 1.613 ± 0.004 s | tempo real (regiões em paralelo) 1.614 ± 0.004 s | memória 42.5 MB
+        t de cada região (última repetição): 1.597 s
+        atratores 2 | grupos novos na Etapa 2: 0 | árvores de células: 0
+  SCM (1 partições): mapa 1.563 ± 0.012 s | detecção 0.010 ± 0.000 s | total 1.573 ± 0.012 s | memória 28.0 MB | atratores 2
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 1.0000 | CSCM × SCM 1 partições 1.0000 | CSCM × original 0.7137
+  Destinos do mapa do CSCM diferentes do mapa serial: 0 de 40000 (0.00%)
+
+  ── k = 2 regiões ──
+  CSCM: t_regiões 0.819 ± 0.020 s (máx) | t_junção 0.012 ± 0.000 s | t_final (rótulos + agrupamento) 0.002 ± 0.000 s
+        t_total = máx(t_regiões) + t_junção = 0.831 ± 0.020 s | tempo real (regiões em paralelo) 0.833 ± 0.020 s | memória 40.9 MB
+        t de cada região (última repetição): 0.797 / 0.810 s
+        atratores 2 | grupos novos na Etapa 2: 0 | árvores de células: 26
+  SCM (2 partições): mapa 0.784 ± 0.007 s | detecção 0.010 ± 0.000 s | total 0.794 ± 0.007 s | memória 28.4 MB | atratores 2
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 0.8623 | CSCM × SCM 2 partições 1.0000 | CSCM × original 0.7153
+  Destinos do mapa do CSCM diferentes do mapa serial: 17086 de 40000 (42.72%)
+
+  ── k = 4 regiões ──
+  CSCM: t_regiões 0.427 ± 0.007 s (máx) | t_junção 0.013 ± 0.001 s | t_final (rótulos + agrupamento) 0.002 ± 0.001 s
+        t_total = máx(t_regiões) + t_junção = 0.439 ± 0.007 s | tempo real (regiões em paralelo) 0.442 ± 0.007 s | memória 41.0 MB
+        t de cada região (última repetição): 0.408 / 0.429 / 0.410 / 0.413 s
+        atratores 2 | grupos novos na Etapa 2: 0 | árvores de células: 2057
+  SCM (4 partições): mapa 0.399 ± 0.002 s | detecção 0.010 ± 0.000 s | total 0.410 ± 0.002 s | memória 29.1 MB | atratores 2
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 0.7671 | CSCM × SCM 4 partições 1.0000 | CSCM × original 0.7141
+  Destinos do mapa do CSCM diferentes do mapa serial: 26346 de 40000 (65.86%)
+
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+▓  Spring Column  ·  grid 200×200
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+  Referência SCM serial: 2 atratores, 8.50 s | PoliBoA original: 1 atratores, 8.41 s
+  SCM serial × original: 0.2726
+
+  ── k = 1 regiões ──
+  CSCM: t_regiões 8.553 ± 0.082 s (máx) | t_junção 0.014 ± 0.000 s | t_final (rótulos + agrupamento) 0.001 ± 0.000 s
+        t_total = máx(t_regiões) + t_junção = 8.567 ± 0.082 s | tempo real (regiões em paralelo) 8.569 ± 0.082 s | memória 42.7 MB
+        t de cada região (última repetição): 8.569 s
+        atratores 2 | grupos novos na Etapa 2: 0 | árvores de células: 0
+  SCM (1 partições): mapa 8.665 ± 0.057 s | detecção 0.010 ± 0.000 s | total 8.674 ± 0.057 s | memória 28.3 MB | atratores 2
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 1.0000 | CSCM × SCM 1 partições 1.0000 | CSCM × original 0.2726
+  Destinos do mapa do CSCM diferentes do mapa serial: 0 de 40000 (0.00%)
+
+  ── k = 2 regiões ──
+  CSCM: t_regiões 4.378 ± 0.057 s (máx) | t_junção 0.012 ± 0.000 s | t_final (rótulos + agrupamento) 0.001 ± 0.000 s
+        t_total = máx(t_regiões) + t_junção = 4.389 ± 0.057 s | tempo real (regiões em paralelo) 4.391 ± 0.057 s | memória 40.6 MB
+        t de cada região (última repetição): 4.262 / 4.440 s
+        atratores 2 | grupos novos na Etapa 2: 0 | árvores de células: 5446
+  SCM (2 partições): mapa 4.206 ± 0.028 s | detecção 0.010 ± 0.001 s | total 4.216 ± 0.028 s | memória 28.7 MB | atratores 2
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 0.8660 | CSCM × SCM 2 partições 1.0000 | CSCM × original 0.2725
+  Destinos do mapa do CSCM diferentes do mapa serial: 11879 de 40000 (29.70%)
+
+  ── k = 4 regiões ──
+  CSCM: t_regiões 2.258 ± 0.009 s (máx) | t_junção 0.013 ± 0.001 s | t_final (rótulos + agrupamento) 0.001 ± 0.000 s
+        t_total = máx(t_regiões) + t_junção = 2.271 ± 0.010 s | tempo real (regiões em paralelo) 2.273 ± 0.011 s | memória 41.6 MB
+        t de cada região (última repetição): 2.181 / 2.129 / 2.157 / 2.267 s
+        atratores 2 | grupos novos na Etapa 2: 0 | árvores de células: 10210
+  SCM (4 partições): mapa 2.423 ± 0.011 s | detecção 0.009 ± 0.000 s | total 2.432 ± 0.011 s | memória 29.4 MB | atratores 2
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 0.8379 | CSCM × SCM 4 partições 1.0000 | CSCM × original 0.2732
+  Destinos do mapa do CSCM diferentes do mapa serial: 15218 de 40000 (38.05%)
+
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+▓  Helmholtz-Duffing  ·  grid 1000×1111
+▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
+  Referência SCM serial: 4 atratores, 35.08 s | PoliBoA original: 4 atratores, 32.21 s
+  SCM serial × original: 0.8717
+
+  ── k = 1 regiões ──
+  CSCM: t_regiões 35.563 ± 0.118 s (máx) | t_junção 0.600 ± 0.011 s | t_final (rótulos + agrupamento) 0.020 ± 0.000 s
+        t_total = máx(t_regiões) + t_junção = 36.163 ± 0.111 s | tempo real (regiões em paralelo) 36.183 ± 0.111 s | memória 1178.4 MB
+        t de cada região (última repetição): 35.516 s
+        atratores 4 | grupos novos na Etapa 2: 0 | árvores de células: 0
+  SCM (1 partições): mapa 35.440 ± 0.389 s | detecção 0.256 ± 0.003 s | total 35.695 ± 0.391 s | memória 777.3 MB | atratores 4
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 1.0000 | CSCM × SCM 1 partições 1.0000 | CSCM × original 0.8717
+  Destinos do mapa do CSCM diferentes do mapa serial: 0 de 1111000 (0.00%)
+
+  ── k = 2 regiões ──
+  CSCM: t_regiões 17.846 ± 0.056 s (máx) | t_junção 0.562 ± 0.016 s | t_final (rótulos + agrupamento) 0.024 ± 0.008 s
+        t_total = máx(t_regiões) + t_junção = 18.409 ± 0.059 s | tempo real (regiões em paralelo) 18.433 ± 0.055 s | memória 1131.5 MB
+        t de cada região (última repetição): 17.453 / 17.909 s
+        atratores 4 | grupos novos na Etapa 2: 0 | árvores de células: 11101
+  SCM (2 partições): mapa 17.820 ± 0.040 s | detecção 0.281 ± 0.013 s | total 18.101 ± 0.027 s | memória 786.2 MB | atratores 4
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 0.9291 | CSCM × SCM 2 partições 0.9286 | CSCM × original 0.8721
+  Destinos do mapa do CSCM diferentes do mapa serial: 383296 de 1111000 (34.50%)
+
+  ── k = 4 regiões ──
+  CSCM: t_regiões 10.666 ± 0.023 s (máx) | t_junção 0.393 ± 0.007 s | t_final (rótulos + agrupamento) 0.019 ± 0.001 s
+        t_total = máx(t_regiões) + t_junção = 11.060 ± 0.029 s | tempo real (regiões em paralelo) 11.079 ± 0.029 s | memória 1131.4 MB
+        t de cada região (última repetição): 10.049 / 9.726 / 9.620 / 10.652 s
+        atratores 5 | grupos novos na Etapa 2: 0 | árvores de células: 28112
+  SCM (4 partições): mapa 10.418 ± 0.095 s | detecção 0.286 ± 0.006 s | total 10.704 ± 0.098 s | memória 804.0 MB | atratores 4
+  Concordância: CSCM × SCM mesmo mapa 1.0000 | CSCM × SCM serial 0.8987 | CSCM × SCM 4 partições 0.8992 | CSCM × original 0.8687
+  Destinos do mapa do CSCM diferentes do mapa serial: 544970 de 1111000 (49.05%)
+
+======================================================================================================================================================
+RESUMO
+======================================================================================================================================================
+  Sistema            Grid        k | Atratores  Novos |  ×SCM mapa  ×SCM ser.  ×Original | t_total CSCM  t_real CSCM        t SCM |   Mem CSCM    Mem SCM
+------------------------------------------------------------------------------------------------------------------------------------------------------
+  Helmholtz-Duffing  200×222     1 |         4      0 |     1.0000     1.0000     0.8677 |      1.463 s      1.465 s      1.442 s |    47.0 MB    31.0 MB
+  Helmholtz-Duffing  200×222     2 |         4      0 |     1.0000     0.9268     0.8653 |      0.743 s      0.745 s      0.722 s |    45.1 MB    31.3 MB
+  Helmholtz-Duffing  200×222     4 |         4      0 |     1.0000     0.9001     0.8660 |      0.403 s      0.405 s      0.389 s |    45.1 MB    32.1 MB
+  Pêndulo forçado    200×200     1 |         2      0 |     1.0000     1.0000     0.7137 |      1.613 s      1.614 s      1.573 s |    42.5 MB    28.0 MB
+  Pêndulo forçado    200×200     2 |         2      0 |     1.0000     0.8623     0.7153 |      0.831 s      0.833 s      0.794 s |    40.9 MB    28.4 MB
+  Pêndulo forçado    200×200     4 |         2      0 |     1.0000     0.7671     0.7141 |      0.439 s      0.442 s      0.410 s |    41.0 MB    29.1 MB
+  Spring Column      200×200     1 |         2      0 |     1.0000     1.0000     0.2726 |      8.567 s      8.569 s      8.674 s |    42.7 MB    28.3 MB
+  Spring Column      200×200     2 |         2      0 |     1.0000     0.8660     0.2725 |      4.389 s      4.391 s      4.216 s |    40.6 MB    28.7 MB
+  Spring Column      200×200     4 |         2      0 |     1.0000     0.8379     0.2732 |      2.271 s      2.273 s      2.432 s |    41.6 MB    29.4 MB
+  Helmholtz-Duffing  1000×1111   1 |         4      0 |     1.0000     1.0000     0.8717 |     36.163 s     36.183 s     35.695 s |  1178.4 MB   777.3 MB
+  Helmholtz-Duffing  1000×1111   2 |         4      0 |     1.0000     0.9291     0.8721 |     18.409 s     18.433 s     18.101 s |  1131.5 MB   786.2 MB
+  Helmholtz-Duffing  1000×1111   4 |         5      0 |     1.0000     0.8987     0.8687 |     11.060 s     11.079 s     10.704 s |  1131.4 MB   804.0 MB
+======================================================================================================================================================
+Done.
