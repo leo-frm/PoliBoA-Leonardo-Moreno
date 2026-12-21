@@ -1,5 +1,5 @@
 # Caso B do pêndulo com o PoliBoA original (incluído sem alteração), 200×200, 1 thread
-include(raw"C:\Users\Leonardo\Desktop\PoliBoA - Leonardo Moreno\ZZ - Poli BoA og\poliboa.jl")
+include(joinpath(@__DIR__, "..", "ZZ - Poli BoA og", "poliboa.jl"))
 
 function pendulum!(dx, x, (c, F, Ω), t)
     dx[1] = x[2]

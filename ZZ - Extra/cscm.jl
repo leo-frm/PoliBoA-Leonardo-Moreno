@@ -10,7 +10,7 @@
 #   - merge_clustered_attractors! (milestone2.jl) é aplicado opcionalmente ao
 #     resultado final da junção, sem alteração.
 #
-# Escolhas de implementação (registradas também em historico_cscm.md):
+# Escolhas de implementação:
 #   - as regiões são blocos contíguos de linhas ao longo de x2 (não cíclico);
 #   - o destino de cada célula é guardado em índice GLOBAL durante a construção da
 #     região e reaproveitado na junção, sem reintegrar (Alg. 5, linha 44);

@@ -2,7 +2,7 @@
 # do pêndulo por integração de alta precisão a partir do centro de cada célula, e
 # concordância do original, do SCM e do GCM com essa referência. 200×200.
 using Accessors, DifferentialEquations, ProgressMeter, Printf
-const REPO = raw"C:\Users\Leonardo\Desktop\PoliBoA - Leonardo Moreno"
+const REPO = joinpath(@__DIR__, "..")
 include(joinpath(REPO, "desenvolvimento_scm", "structures.jl"))
 include(joinpath(REPO, "desenvolvimento_scm", "utils.jl"))
 include(joinpath(REPO, "desenvolvimento_scm", "milestone2.jl"))
