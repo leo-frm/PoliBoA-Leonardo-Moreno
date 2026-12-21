@@ -15,7 +15,18 @@ include("utils.jl")
 include("milestone2.jl")
 include("milestone4.jl")
 include("milestone5.jl")
-include("poliboa_original.jl")
+# PoliBoA original (poliboa.jl, sem alterações): carrega só as funções de solução
+# usadas como referência; tipos e utilitários vêm de structures.jl e utils.jl.
+function funcao_original(ex)
+    ex isa Expr && ex.head == :function || return nothing
+    sig = ex.args[1]
+    while sig isa Expr && sig.head in (:(::), :where)
+        sig = sig.args[1]
+    end
+    nome = sig isa Expr && sig.head == :call ? sig.args[1] : nothing
+    return nome in (:populate_basins, :map_cells, :search_for_attractor!, :join_results!) ? ex : nothing
+end
+include(funcao_original, "../poliboa.jl")
 
 #Teste
 # Helmholtz-Duffing

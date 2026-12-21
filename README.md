@@ -18,9 +18,9 @@ As opiniões, hipóteses e conclusões ou recomendações expressas neste materi
 
 | Caminho | Conteúdo |
 |---|---|
-| `desenvolvimento_scm/` | Módulo SCM: estruturas (`structures.jl`), utilitários (`utils.jl`), milestones 1, 2, 4 e 5 (`milestone*.jl`), testes (`tests_milestone*.jl`) e as funções do PoliBoA original usadas nas comparações (`poliboa_original.jl`). |
+| `desenvolvimento_scm/` | Módulo SCM: estruturas (`structures.jl`), utilitários (`utils.jl`), milestones 1, 2, 4 e 5 (`milestone*.jl`), testes (`tests_milestone*.jl`). |
 | `desenvolvimento_gcm/` | Módulo GCM, com a mesma organização. |
-| `poliboa.jl` | PoliBoA original, sem alterações. |
+| `poliboa.jl` | PoliBoA original, sem alterações, usado como referência nos testes de comparação (`tests_milestone5*.jl`). |
 
 As figuras `.png` de cada pasta são as bacias geradas pelos testes.
 

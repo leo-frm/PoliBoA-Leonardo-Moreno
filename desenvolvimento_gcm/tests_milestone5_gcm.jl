@@ -17,7 +17,18 @@ include("../desenvolvimento_scm/utils.jl")
 include("../desenvolvimento_scm/milestone2.jl")
 include("../desenvolvimento_scm/milestone4.jl")
 include("../desenvolvimento_scm/milestone5.jl")
-include("../desenvolvimento_scm/poliboa_original.jl")
+# PoliBoA original (poliboa.jl, sem alterações): carrega só as funções de solução
+# usadas como referência; tipos e utilitários vêm de structures.jl e utils.jl.
+function funcao_original(ex)
+    ex isa Expr && ex.head == :function || return nothing
+    sig = ex.args[1]
+    while sig isa Expr && sig.head in (:(::), :where)
+        sig = sig.args[1]
+    end
+    nome = sig isa Expr && sig.head == :call ? sig.args[1] : nothing
+    return nome in (:populate_basins, :map_cells, :search_for_attractor!, :join_results!) ? ex : nothing
+end
+include(funcao_original, "../poliboa.jl")
 include("structures_gcm.jl")
 include("utils_gcm.jl")
 include("milestone1_gcm.jl")
