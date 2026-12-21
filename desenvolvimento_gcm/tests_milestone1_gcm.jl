@@ -209,7 +209,7 @@ function test_gcm_pendulum(divs; c=0.5, F=1.07, Ω=2/3, subgrid=[10, 10], m=10, 
     result = bench_gcm_pendulum(divs, c=c, F=F, Ω=Ω, subgrid=subgrid, m=m, sampling=sampling)
     plt = plotbasins(result)
     plot!(plt, dpi=300)
-    savefig(plt, joinpath(@__DIR__, "..", "ZZ - Extra", "pend_gcm_$(divs)x$(divs)_m1.png"))
+    savefig(plt, joinpath(@__DIR__, "pend_gcm_$(divs)x$(divs)_m1.png"))
     display(plt)
 end
 

@@ -201,7 +201,7 @@ function test_scm_pendulum_p(divs; c=0.5, F=1.07, Ω=2/3, threads=1)
     result = bench_scm_pendulum_p(divs, c=c, F=F, Ω=Ω, threads=threads)
     plt = plotbasins(result)
     plot!(plt, dpi=300)
-    savefig(plt, joinpath(@__DIR__, "..", "ZZ - Extra", "pend_scm_$(divs)x$(divs)_m4.png"))
+    savefig(plt, joinpath(@__DIR__, "pend_scm_$(divs)x$(divs)_m4.png"))
     display(plt)
 end
 

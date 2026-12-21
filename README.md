@@ -18,11 +18,11 @@ As opiniões, hipóteses e conclusões ou recomendações expressas neste materi
 
 | Caminho | Conteúdo |
 |---|---|
-| `desenvolvimento_scm/` | Módulo SCM: estruturas (`structures.jl`), utilitários (`utils.jl`), construção do mapa (`milestone1.jl`), detecção de atratores e bacias (`milestone2.jl`), construção paralela (`milestone4.jl`), métricas de comparação (`milestone5.jl`) e os testes de cada etapa (`tests_milestone*.jl`). `poliboa_original.jl` reúne as funções do PoliBoA original usadas como grupo de controle. |
-| `desenvolvimento_gcm/` | Módulo GCM, com a mesma organização: mapa probabilístico em formato CSR, análise por cadeia de Markov (Hsu, 1987), construção paralela, métricas e testes. |
-| `ZZ - Extra/` | Scripts de validação citados no relatório: bacia de referência de alta precisão e atratores do pêndulo (`pend_diag_*.jl`), pêndulo com o PoliBoA original (`pend_og_m1.jl`) e comparação com o *Clustered SCM* de Gyebrószki e Csernák, 2017 (`cscm.jl`, `lit_cscm*.jl`). Os testes do pêndulo gravam suas figuras nesta pasta. |
-| `poliboa.jl` | PoliBoA original, sem alterações, usado como referência nas comparações. |
-| `figuras/` | Figuras 1 a 3 do relatório científico final. |
+| `desenvolvimento_scm/` | Módulo SCM: estruturas (`structures.jl`), utilitários (`utils.jl`), milestones 1, 2, 4 e 5 (`milestone*.jl`), testes (`tests_milestone*.jl`) e as funções do PoliBoA original usadas nas comparações (`poliboa_original.jl`). |
+| `desenvolvimento_gcm/` | Módulo GCM, com a mesma organização. |
+| `poliboa.jl` | PoliBoA original, sem alterações. |
+
+As figuras `.png` de cada pasta são as bacias geradas pelos testes.
 
 ## Requisitos
 
@@ -50,10 +50,9 @@ julia --threads 4 tests_milestone4_gcm.jl
 julia --threads 4 tests_milestone5_gcm.jl   # inclui o GCM em grid grosseiro frente ao SCM refinado
 ```
 
-Os scripts de `ZZ - Extra/` rodam do mesmo modo (`julia --threads 4 "ZZ - Extra/lit_cscm.jl"`, por exemplo). Os tempos medidos dependem da máquina; os do relatório foram obtidos em um Intel Core i5-11400F.
+Os tempos medidos dependem da máquina; os do relatório foram obtidos em um Intel Core i5-11400F.
 
 ## Referências
 
 - Bernardino, J. P. S.; Provasi, R., 2022. Ferramentas numéricas para dinâmica não-linear: obtenção de bacias de atração para sistemas de um grau de liberdade usando processamento paralelo.
-- Gyebrószki, G.; Csernák, G., 2017. Clustered Simple Cell Mapping: an extension to the Simple Cell Mapping method. *Communications in Nonlinear Science and Numerical Simulation*, 42, 607–622.
 - Hsu, C. S., 1987. *Cell-to-Cell Mapping: A Method of Global Analysis for Nonlinear Systems*. New York: Springer-Verlag.
