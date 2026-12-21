@@ -1,7 +1,0 @@
-CSCM k=4: 5 atratores com agrupamento, 5 sem agrupamento
-Blocos de linhas: [(1, 278), (279, 556), (557, 833), (834, 1111)]
-  #1:  2 células, bacia 0.1108 | 1º ponto (-0.74235, -0.48605) | trajetória contínua termina na célula 373175 (bacia 1) | linha(s) [376, 375]
-  #2:  3 células, bacia 0.1240 | 1º ponto (0.26205, -0.16742) | trajetória contínua termina na célula 492543 (bacia 2) | linha(s) [494, 492, 493]
-  #3:  1 células, bacia 0.0046 | 1º ponto (-0.73155, -0.48875) | trajetória contínua termina na célula 374174 (bacia 3) | linha(s) [375]
-  #4:  1 células, bacia 0.5526 | 1º ponto (0.84255, 0.06751) | trajetória contínua termina na célula 581757 (bacia 4) | linha(s) [581]
-  #5:  1 células, bacia 0.2079 | 1º ponto (-0.70185, 0.11611) | trajetória contínua termina na célula 598185 (bacia 5) | linha(s) [599]

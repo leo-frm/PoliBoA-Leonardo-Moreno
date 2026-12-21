@@ -16,12 +16,13 @@ As opiniões, hipóteses e conclusões ou recomendações expressas neste materi
 
 ## Estrutura
 
-| Pasta | Conteúdo |
+| Caminho | Conteúdo |
 |---|---|
 | `desenvolvimento_scm/` | Módulo SCM: estruturas (`structures.jl`), utilitários (`utils.jl`), construção do mapa (`milestone1.jl`), detecção de atratores e bacias (`milestone2.jl`), construção paralela (`milestone4.jl`), métricas de comparação (`milestone5.jl`) e os testes de cada etapa (`tests_milestone*.jl`). `poliboa_original.jl` reúne as funções do PoliBoA original usadas como grupo de controle. |
-| `desenvolvimento_gcm/` | Módulo GCM, com a mesma organização: mapa probabilístico em formato CSR, análise por cadeia de Markov (Hsu, 1987), construção paralela, métricas e testes. As figuras `gcm_basin_*.png` são saídas dos testes. |
-| `ZZ - Poli BoA og/` | PoliBoA original, sem alterações, usado como referência nas comparações. |
-| `ZZ - Extra/` | Scripts e logs de validação citados no relatório: pêndulo forçado (`pend_*`), bacia de referência de alta precisão (`pend_diag_bacias.jl`), atratores do pêndulo (`pend_diag_atratores.jl`), comparação com o *Clustered SCM* de Gyebrószki e Csernák, 2017 (`cscm.jl`, `lit_cscm*.jl`) e logs dos testes oficiais (`m1b.log`, `m4b.log`, `m5b.log`). Os testes do pêndulo gravam suas figuras nesta pasta. |
+| `desenvolvimento_gcm/` | Módulo GCM, com a mesma organização: mapa probabilístico em formato CSR, análise por cadeia de Markov (Hsu, 1987), construção paralela, métricas e testes. |
+| `ZZ - Extra/` | Scripts de validação citados no relatório: bacia de referência de alta precisão e atratores do pêndulo (`pend_diag_*.jl`), pêndulo com o PoliBoA original (`pend_og_m1.jl`) e comparação com o *Clustered SCM* de Gyebrószki e Csernák, 2017 (`cscm.jl`, `lit_cscm*.jl`). Os testes do pêndulo gravam suas figuras nesta pasta. |
+| `poliboa.jl` | PoliBoA original, sem alterações, usado como referência nas comparações. |
+| `figuras/` | Figuras 1 a 3 do relatório científico final. |
 
 ## Requisitos
 
