@@ -24,6 +24,8 @@ As opiniões, hipóteses e conclusões ou recomendações expressas neste materi
 
 As figuras `.png` de cada pasta são as bacias geradas pelos testes.
 
+A numeração segue o plano original de cinco milestones. A milestone 3 (*lazy evaluation*) foi descartada, porque a classificação de todas as células exige o mapa completo, como registrado nos relatórios parcial e final.
+
 ## Requisitos
 
 Julia 1.11 (os resultados do relatório usaram a 1.11.6) com os pacotes:
